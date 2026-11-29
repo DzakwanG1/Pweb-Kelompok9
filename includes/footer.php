@@ -1,0 +1,1 @@
+<footer class="site-footer"><p>Sadida Fried Chicken · Jl. Merbabu 194, Dermo, Kediri</p><p><a href="https://wa.me/6282232640637">WhatsApp 0822-3264-0637</a></p></footer><script src="assets/js/main.js"></script></body></html>

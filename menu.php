@@ -1,0 +1,3 @@
+<?php $pageTitle='Menu dan Harga'; require __DIR__.'/includes/header.php'; ?>
+<main class="container"><h1>Menu &amp; Harga</h1><input id="menu-search" type="search" placeholder="Cari menu"><div id="menu-filters" class="filters"><button data-category="Semua">Semua</button><button data-category="Ayam">Ayam</button><button data-category="Paket">Paket</button><button data-category="Minuman">Minuman</button><button data-category="Tambahan">Tambahan</button></div><section id="menu-list" class="menu-grid"><p>TODO: kartu menu data dummy, search/filter JS, tombol pesan via WhatsApp.</p></section><section class="panel"><h2>Tanya via WhatsApp</h2><a href="https://wa.me/6282232640637">Chat Sadida</a></section></main>
+<?php require __DIR__.'/includes/footer.php'; ?>

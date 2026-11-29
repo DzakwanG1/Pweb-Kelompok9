@@ -1,0 +1,2 @@
+<?php // TODO include check-session before rendering. ?>
+<?php $pageTitle='Dashboard Admin'; require __DIR__.'/../includes/header.php'; ?><main class="container"><h1>Dashboard Admin</h1><section class="panel"><p>TODO: statistik menu, total ulasan, lokasi aktif, ulasan ditampilkan, 5 ulasan terbaru dan akses cepat. Data dari backend/stats/get-stats.php</p></section><nav><a href="kelola-menu.php">Kelola Menu</a> · <a href="kelola-ulasan.php">Kelola Ulasan</a> · <a href="kelola-lokasi.php">Kelola Lokasi</a></nav></main><?php require __DIR__.'/../includes/footer.php'; ?>

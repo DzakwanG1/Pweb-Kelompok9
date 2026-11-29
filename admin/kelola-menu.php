@@ -1,0 +1,2 @@
+<?php // TODO session check, read menus via backend/menu/get-menu.php?all=1. ?>
+<?php $pageTitle='Kelola Menu'; require __DIR__.'/../includes/header.php'; ?><main class="container"><h1>Kelola Menu &amp; Harga</h1><section class="panel"><p>TODO: tabel semua menu, status aktif/nonaktif, edit, tambah (opsional), nonaktifkan menu. is_featured maksimal 3 menu. Search/filter, N menu ditemukan. Table overflow-scroll di mobile.</p></section></main><?php require __DIR__.'/../includes/footer.php'; ?>
