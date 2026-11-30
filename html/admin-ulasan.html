@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelola Ulasan | Admin Sadida Fried Chicken</title>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="admin-page admin-ulasan">
+<div class="admin-layout">
+
+  <aside class="admin-sidebar" aria-label="Sidebar admin">
+    <div class="admin-brand">
+      <p class="admin-brand-name">SADIDA</p>
+      <p class="admin-brand-sub">ADMIN PANEL</p>
+    </div>
+    <nav class="admin-nav" aria-label="Navigasi admin">
+      <ul class="admin-nav-list">
+        <li><a href="admin-dashboard.html">⌂ Dashboard</a></li>
+        <li><a href="admin-menu.html">☰ Kelola Menu</a></li>
+        <li><a href="admin-ulasan.html" aria-current="page">☆ Kelola Ulasan</a></li>
+        <li><a href="admin-lokasi.html">⌖ Kelola Lokasi</a></li>
+      </ul>
+    </nav>
+    <div class="admin-account">
+      <p class="admin-account-label">AKUN</p>
+      <p class="admin-account-name">Admin Sadida</p>
+      <p class="admin-account-role">Administrator</p>
+      <a class="btn btn-logout" href="admin-login.html">↪ Keluar</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <header class="admin-page-header">
+      <p class="admin-breadcrumb">SADIDA FRIED CHICKEN / ADMIN</p>
+      <h1 class="admin-page-title">Kelola Ulasan</h1>
+      <p class="admin-page-desc">Tinjau ulasan pelanggan dan atur apakah ulasan ditampilkan di website.</p>
+    </header>
+
+    <section class="admin-toolbar" aria-label="Cari dan filter ulasan">
+      <form class="admin-filter-form" action="admin-ulasan.html" method="get" role="search">
+        <div class="form-field">
+          <label for="review-search">Cari pelanggan</label>
+          <input type="search" id="review-search" name="q" placeholder="Cari nama pelanggan...">
+        </div>
+        <div class="form-field">
+          <label for="review-status-filter">Status</label>
+          <select id="review-status-filter" name="status">
+            <option value="">Semua ulasan</option>
+            <option value="ditampilkan">Ditampilkan</option>
+            <option value="disembunyikan">Disembunyikan</option>
+          </select>
+        </div>
+      </form>
+    </section>
+
+    <section class="table-section" aria-labelledby="review-table-title">
+      <h2 id="review-table-title" class="section-title">Daftar Ulasan</h2>
+      <div class="table-wrapper">
+      <table class="data-table review-table">
+        <caption class="visually-hidden">Daftar ulasan pelanggan</caption>
+        <thead>
+          <tr>
+            <th scope="col">Pelanggan</th>
+            <th scope="col">Rating</th>
+            <th scope="col">Ulasan</th>
+            <th scope="col">Tanggal</th>
+            <th scope="col">Status</th>
+            <th scope="col">Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Rina</td>
+          <td><span aria-label="Rating 5 dari 5">★★★★★</span></td>
+          <td>Ayamnya enak, sambalnya mantap!</td>
+          <td>28 Nov 2026</td>
+          <td>Ditampilkan</td>
+          <td class="table-actions"><button type="button">Sembunyikan</button> <button type="button">Hapus</button></td>
+        </tr>
+        <tr>
+          <td>Dimas</td>
+          <td><span aria-label="Rating 4 dari 5">★★★★☆</span></td>
+          <td>Harga terjangkau dan porsinya cukup.</td>
+          <td>28 Nov 2026</td>
+          <td>Ditampilkan</td>
+          <td class="table-actions"><button type="button">Sembunyikan</button> <button type="button">Hapus</button></td>
+        </tr>
+        <tr>
+          <td>Nadia</td>
+          <td><span aria-label="Rating 2 dari 5">★★☆☆☆</span></td>
+          <td>Pesanan agak lama, semoga bisa ditingkatkan.</td>
+          <td>28 Nov 2026</td>
+          <td>Ditampilkan</td>
+          <td class="table-actions"><button type="button">Sembunyikan</button> <button type="button">Hapus</button></td>
+        </tr>
+        <tr>
+          <td>Budi</td>
+          <td><span aria-label="Rating 5 dari 5">★★★★★</span></td>
+          <td>Rasanya cocok, bakal pesan lagi.</td>
+          <td>28 Nov 2026</td>
+          <td>Disembunyikan</td>
+          <td class="table-actions"><button type="button">Tampilkan</button> <button type="button">Hapus</button></td>
+        </tr>
+        <tr>
+          <td>Fajar</td>
+          <td><span aria-label="Rating 3 dari 5">★★★☆☆</span></td>
+          <td>Untuk rasa sudah oke, kemasan bisa diperbaiki.</td>
+          <td>28 Nov 2026</td>
+          <td>Ditampilkan</td>
+          <td class="table-actions"><button type="button">Sembunyikan</button> <button type="button">Hapus</button></td>
+        </tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="table-note">Ulasan negatif yang relevan tetap dapat ditampilkan; sembunyikan hanya jika spam atau tidak pantas.</p>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>

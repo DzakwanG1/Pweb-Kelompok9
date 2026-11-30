@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Admin | Admin Sadida Fried Chicken</title>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="admin-page admin-dashboard">
+<div class="admin-layout">
+
+  <aside class="admin-sidebar" aria-label="Sidebar admin">
+    <div class="admin-brand">
+      <p class="admin-brand-name">SADIDA</p>
+      <p class="admin-brand-sub">ADMIN PANEL</p>
+    </div>
+    <nav class="admin-nav" aria-label="Navigasi admin">
+      <ul class="admin-nav-list">
+        <li><a href="admin-dashboard.html" aria-current="page">⌂ Dashboard</a></li>
+        <li><a href="admin-menu.html">☰ Kelola Menu</a></li>
+        <li><a href="admin-ulasan.html">☆ Kelola Ulasan</a></li>
+        <li><a href="admin-lokasi.html">⌖ Kelola Lokasi</a></li>
+      </ul>
+    </nav>
+    <div class="admin-account">
+      <p class="admin-account-label">AKUN</p>
+      <p class="admin-account-name">Admin Sadida</p>
+      <p class="admin-account-role">Administrator</p>
+      <a class="btn btn-logout" href="admin-login.html">↪ Keluar</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <header class="admin-page-header">
+      <p class="admin-breadcrumb">SADIDA FRIED CHICKEN / ADMIN</p>
+      <h1 class="admin-page-title">Dashboard Admin</h1>
+      <p class="admin-page-desc">Ringkasan aktivitas website hari ini</p>
+    </header>
+
+    <section class="stat-section" aria-label="Ringkasan statistik">
+      <div class="stat-grid">
+        <!-- KARTU STATISTIK 1 (salin/hapus <article>) -->
+        <article class="stat-card">
+          <h2 class="stat-label">Total Menu</h2>
+          <p class="stat-value">12</p>
+          <p class="stat-desc">Menu tersedia</p>
+        </article>
+        <article class="stat-card">
+          <h2 class="stat-label">Total Ulasan</h2>
+          <p class="stat-value">48</p>
+          <p class="stat-desc">Ulasan pelanggan</p>
+        </article>
+        <article class="stat-card">
+          <h2 class="stat-label">Lokasi Aktif</h2>
+          <p class="stat-value">2</p>
+          <p class="stat-desc">Cabang aktif</p>
+        </article>
+        <article class="stat-card">
+          <h2 class="stat-label">Ulasan Ditampilkan</h2>
+          <p class="stat-value">42</p>
+          <p class="stat-desc">Tampil di website</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="dashboard-columns">
+      <section class="quick-access" aria-labelledby="quick-title">
+        <h2 id="quick-title" class="section-title">Akses cepat</h2>
+        <ul class="quick-list">
+          <li class="quick-item"><a href="admin-menu.html"><strong>Kelola menu dan harga</strong><span>Tambah menu atau perbarui harga</span> ›</a></li>
+          <li class="quick-item"><a href="admin-ulasan.html"><strong>Kelola ulasan pelanggan</strong><span>Moderasi ulasan yang masuk</span> ›</a></li>
+          <li class="quick-item"><a href="admin-lokasi.html"><strong>Kelola lokasi cabang</strong><span>Perbarui informasi cabang</span> ›</a></li>
+        </ul>
+      </section>
+
+      <section class="recent-activity" aria-labelledby="activity-title">
+        <h2 id="activity-title" class="section-title">Aktivitas terbaru</h2>
+        <ul class="activity-list">
+          <li class="activity-item"><p>Ulasan baru diterima</p><time>2 menit lalu</time></li>
+          <li class="activity-item"><p>Harga menu diperbarui</p><time>Hari ini, 10.30</time></li>
+          <li class="activity-item"><p>Lokasi cabang diedit</p><time>Kemarin</time></li>
+        </ul>
+      </section>
+    </div>
+
+    <aside class="admin-note" aria-labelledby="note-title">
+      <h2 id="note-title" class="admin-note-title">Catatan admin</h2>
+      <p>Pastikan informasi menu, ulasan, dan lokasi selalu diperbarui agar pelanggan mendapat informasi yang akurat.</p>
+      <p>Gunakan menu di sidebar untuk mengelola konten website.</p>
+    </aside>
+
+  </main>
+</div>
+</body>
+</html>

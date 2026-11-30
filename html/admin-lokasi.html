@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelola Lokasi / Cabang | Admin Sadida Fried Chicken</title>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="admin-page admin-lokasi">
+<div class="admin-layout">
+
+  <aside class="admin-sidebar" aria-label="Sidebar admin">
+    <div class="admin-brand">
+      <p class="admin-brand-name">SADIDA</p>
+      <p class="admin-brand-sub">ADMIN PANEL</p>
+    </div>
+    <nav class="admin-nav" aria-label="Navigasi admin">
+      <ul class="admin-nav-list">
+        <li><a href="admin-dashboard.html">⌂ Dashboard</a></li>
+        <li><a href="admin-menu.html">☰ Kelola Menu</a></li>
+        <li><a href="admin-ulasan.html">☆ Kelola Ulasan</a></li>
+        <li><a href="admin-lokasi.html" aria-current="page">⌖ Kelola Lokasi</a></li>
+      </ul>
+    </nav>
+    <div class="admin-account">
+      <p class="admin-account-label">AKUN</p>
+      <p class="admin-account-name">Admin Sadida</p>
+      <p class="admin-account-role">Administrator</p>
+      <a class="btn btn-logout" href="admin-login.html">↪ Keluar</a>
+    </div>
+  </aside>
+
+  <main class="admin-content">
+    <header class="admin-page-header">
+      <p class="admin-breadcrumb">SADIDA FRIED CHICKEN / ADMIN</p>
+      <h1 class="admin-page-title">Kelola Lokasi / Cabang</h1>
+      <p class="admin-page-desc">Tambah, edit, atau nonaktifkan informasi lokasi usaha.</p>
+    </header>
+
+    <section class="admin-toolbar" aria-label="Cari dan filter lokasi">
+      <a class="btn btn-primary" href="#form-lokasi">+ Tambah Lokasi</a>
+      <form class="admin-filter-form" action="admin-lokasi.html" method="get" role="search">
+        <div class="form-field"><label for="location-search">Cari lokasi</label><input type="search" id="location-search" name="q" placeholder="Cari nama lokasi..."></div>
+        <div class="form-field"><label for="location-status-filter">Status</label>
+          <select id="location-status-filter" name="status"><option value="">Semua status</option><option value="aktif">Aktif</option><option value="nonaktif">Nonaktif</option></select></div>
+      </form>
+    </section>
+
+    <section class="table-section" aria-labelledby="location-table-title">
+      <h2 id="location-table-title" class="section-title">Daftar Cabang</h2>
+      <p class="table-count">2 lokasi terdaftar</p>
+      <div class="table-wrapper">
+      <table class="data-table location-table">
+        <caption class="visually-hidden">Daftar lokasi dan cabang</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nama Cabang</th>
+            <th scope="col">Alamat</th>
+            <th scope="col">Kontak</th>
+            <th scope="col">Status</th>
+            <th scope="col">Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sadida Dermo</td>
+            <td>Jl. Merbabu 194, Dermo, Mojoroto, Kediri <a href="#">Lihat Google Maps ↗</a></td>
+            <td>0812 3456 7890</td>
+            <td>Aktif</td>
+            <td class="table-actions"><a href="#form-lokasi">Edit</a> <button type="button">Nonaktifkan</button></td>
+          </tr>
+          <tr>
+            <td>Sadida Cabang 2</td>
+            <td>Alamat cabang kedua, Kediri <a href="#">Lihat Google Maps ↗</a></td>
+            <td>0812 0000 0000</td>
+            <td>Nonaktif</td>
+            <td class="table-actions"><a href="#form-lokasi">Edit</a> <button type="button">Aktifkan</button></td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section class="admin-form-section" id="form-lokasi" aria-labelledby="form-lokasi-title">
+      <h2 id="form-lokasi-title" class="section-title">Form tambah / edit lokasi</h2>
+      <form class="admin-form" action="#" method="post">
+        <div class="form-field"><label for="loc-name">Nama cabang</label><input type="text" id="loc-name" name="nama" placeholder="Isi data..." required></div>
+        <div class="form-field"><label for="loc-wa">WhatsApp</label><input type="tel" id="loc-wa" name="whatsapp" placeholder="Isi data..."></div>
+        <div class="form-field"><label for="loc-address">Alamat lengkap</label><textarea id="loc-address" name="alamat" rows="3" placeholder="Isi data..." required></textarea></div>
+        <div class="form-field"><label for="loc-maps">Link Google Maps</label><input type="url" id="loc-maps" name="maps" placeholder="Isi data..."></div>
+        <div class="form-field"><label for="loc-phone">Nomor telepon</label><input type="tel" id="loc-phone" name="telepon" placeholder="Isi data..."></div>
+        <div class="form-field"><label for="loc-status">Status</label>
+          <select id="loc-status" name="status"><option value="aktif">● Aktif</option><option value="nonaktif">Nonaktif</option></select></div>
+        <button type="submit" class="btn btn-primary">Simpan</button>
+      </form>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
