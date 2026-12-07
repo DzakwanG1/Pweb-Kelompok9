@@ -19,7 +19,7 @@ Website Sadida Fried Chicken dibuat untuk memenuhi Final Project mata kuliah Pem
 ## Teknologi
 - PHP
 - HTML, CSS, JavaScript
-- MySQL
+- SQLite
 
 ## Anggota Kelompok 9
 1. Rokhmatul Ilma Khanifa - 5053251001
