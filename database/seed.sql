@@ -9,15 +9,15 @@ DELETE FROM menus;
 INSERT INTO menus
 (name, category, price, image, description, is_active, is_featured)
 VALUES
-('Fried Chicken Hemat + Saus Sachet', 'Ayam', 8000, NULL, NULL, 1, 1),
-('Fried Chicken Jumbo + Saus Sachet', 'Ayam', 10000, NULL, NULL, 1, 0),
-('Fried Chicken Hemat + Sambal', 'Ayam', 10000, NULL, NULL, 1, 0),
-('Fried Chicken Jumbo + Sambal', 'Ayam', 12000, NULL, NULL, 1, 0),
+('Fried Chicken Hemat + Saus Sachet', 'Ayam', 8000, 'assets/images/ffried chicken hemat + saus sachet.jpeg', NULL, 1, 1),
+('Fried Chicken Jumbo + Saus Sachet', 'Ayam', 10000, 'assets/images/fried chicken jumbo + saus sachet.jpeg', NULL, 1, 0),
+('Fried Chicken Hemat + Sambal', 'Ayam', 10000, 'assets/images/fried chicken hemat + sambal.jpeg', NULL, 1, 0),
+('Fried Chicken Jumbo + Sambal', 'Ayam', 12000, 'assets/images/fried chicken jumbo + sambal.jpeg', NULL, 1, 0),
 
-('Nasi Fried Chicken Hemat + Saus Sachet', 'Ayam', 10000, NULL, NULL, 1, 0),
-('Nasi Fried Chicken Hemat + Sambal', 'Ayam', 12000, NULL, NULL, 1, 0),
-('Nasi Fried Chicken Jumbo + Saus Sachet', 'Ayam', 13000, NULL, NULL, 1, 0),
-('Nasi Fried Chicken Jumbo + Sambal', 'Ayam', 14000, NULL, NULL, 1, 0),
+('Nasi Fried Chicken Hemat + Saus Sachet', 'Ayam', 10000, 'assets/images/nasi fried chicken hemat + saus sachet.jpeg', NULL, 1, 0),
+('Nasi Fried Chicken Hemat + Sambal', 'Ayam', 12000, 'assets/images/nasi fried chicken hemat + sambal.jpeg', NULL, 1, 0),
+('Nasi Fried Chicken Jumbo + Saus Sachet', 'Ayam', 13000, 'assets/images/nasi fried chicken jumbo + saus sachet.jpeg', NULL, 1, 0),
+('Nasi Fried Chicken Jumbo + Sambal', 'Ayam', 14000, 'assets/images/nasi fried chicken jumbo + sambal.jpeg', NULL, 1, 0),
 
 ('Fried Chicken Hemat Saus Siram', 'Ayam', 11000, NULL, NULL, 1, 0),
 ('Fried Chicken Jumbo Saus Siram', 'Ayam', 13000, NULL, NULL, 1, 0),
@@ -40,7 +40,7 @@ INSERT INTO menus
 (name, category, price, image, description, is_active, is_featured)
 VALUES
 ('Paket Hemat + Air Mineral', 'Paket', 11000, NULL, NULL, 1, 0),
-('Paket Hemat Sambal + Air Mineral', 'Paket', 13000, NULL, NULL, 1, 0),
+('Paket Hemat Sambal + Air Mineral', 'Paket', 13000, 'assets/images/paket hemat sambal + air mineral.jpeg', NULL, 1, 0),
 ('Paket Jumbo + Air Mineral', 'Paket', 14000, NULL, NULL, 1, 0),
 ('Paket Jumbo Sambal + Air Mineral', 'Paket', 15000, NULL, NULL, 1, 0);
 
@@ -49,10 +49,10 @@ VALUES
 INSERT INTO menus
 (name, category, price, image, description, is_active, is_featured)
 VALUES
-('Paket Hemat + Es Teh', 'Paket', 13000, NULL, NULL, 1, 0),
+('Paket Hemat + Es Teh', 'Paket', 13000, 'assets/images/paket hemat sambal + es teh.jpeg', NULL, 1, 0),
 ('Paket Hemat Sambal + Es Teh', 'Paket', 15000, NULL, NULL, 1, 0),
-('Paket Jumbo + Es Teh', 'Paket', 16000, NULL, NULL, 1, 0),
-('Paket Jumbo Sambal + Es Teh', 'Paket', 17000, NULL, NULL, 1, 0);
+('Paket Jumbo + Es Teh', 'Paket', 16000, 'assets/images/paket jumbo saus sachet + es teh.jpeg', NULL, 1, 0),
+('Paket Jumbo Sambal + Es Teh', 'Paket', 17000, 'assets/images/paket jumbo sambal + es teh.jpeg', NULL, 1, 0);
 
 -- 5. MENU CLBK
 

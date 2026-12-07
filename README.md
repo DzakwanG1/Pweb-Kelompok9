@@ -1,32 +1,44 @@
-# Sadida Fried Chicken
+# Sadida Fried Chicken — Website Kelompok 9
 
-Website Sadida Fried Chicken dibuat untuk memenuhi Final Project mata kuliah Pemrograman Web Kelompok 9. Website ini bertujuan untuk membantu pelanggan mendapatkan informasi mengenai Sadida Fried Chicken, mulai dari menu, harga, lokasi cabang, hingga kontak dan ulasan.
+Website informasi Sadida Fried Chicken untuk Final Project Pemrograman Web.
 
-## Fitur
+## Fitur pelanggan
+- Beranda dengan banner/foto dan menu pilihan.
+- Profil singkat dan perjalanan usaha.
+- Daftar menu, harga, pencarian, dan filter kategori.
+- Informasi lokasi dengan peta.
+- Kontak WhatsApp.
+- Formulir ulasan pelanggan. Ulasan baru menunggu persetujuan admin.
 
-**Pelanggan**
-- Melihat informasi Sadida Fried Chicken
-- Melihat menu dan harga
-- Melihat lokasi dan kontak cabang
-- Mengirim ulasan
-
-**Admin**
-- Login admin
-- Mengelola menu dan harga
-- Mengelola ulasan pelanggan
-- Mengelola lokasi cabang
+## Fitur admin
+- Login admin.
+- Dashboard ringkasan.
+- Menambah dan menonaktifkan menu.
+- Mengatur menu pilihan beranda (maksimal 3).
+- Menampilkan, menyembunyikan, dan menghapus ulasan.
+- Menambahkan lokasi.
 
 ## Teknologi
-- PHP
-- HTML, CSS, JavaScript
-- SQLite
+PHP 8.2+, SQLite (PDO SQLite), HTML, CSS, JavaScript.
 
-## Anggota Kelompok 9
-1. Rokhmatul Ilma Khanifa - 5053251001
-2. Sulthan Zakinun Nasywa - 5053251008
-3. Dzakwan Ghonim Fath’han Mubina - 5053251045
+## Menjalankan di XAMPP (Windows)
+1. Pastikan ekstensi `pdo_sqlite` aktif di `C:\xampp\php\php.ini`.
+2. Buka terminal di folder utama `Pweb-Kelompok9`.
+3. Siapkan database dan akun admin:
+   ```powershell
+   C:\xampp\php\php.exe database/setup.php admin passwordku123
+   ```
+   Ganti `passwordku123` dengan password pribadi minimal 8 karakter.
+4. Jalankan server dari folder utama project:
+   ```powershell
+   C:\xampp\php\php.exe -S localhost:8000
+   ```
+5. Buka `http://localhost:8000`.
+6. Halaman admin: `http://localhost:8000/admin/login.php`.
 
----
+Jika database sudah berisi data, setup tidak akan mengisi ulang seed. Untuk database baru, tabel dan data menu awal akan dibuat otomatis.
 
-Final Project Pemrograman Web  
-Mitra: Sadida Fried Chicken
+## Catatan konten
+- Harga dan nama menu mengikuti data yang tersedia di database project. Konfirmasi kembali ke mitra sebelum website dipublikasikan.
+- Foto yang tersedia di `assets/images` digunakan sebagai foto menu dan hero. Pastikan foto tersebut memang disetujui mitra untuk publikasi.
+- Informasi profil yang belum dikonfirmasi tidak ditambahkan sebagai fakta baru.

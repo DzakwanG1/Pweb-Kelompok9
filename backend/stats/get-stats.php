@@ -1,2 +1,4 @@
-<?php // Optional X07: total menus/reviews/active locations/visible reviews and 5 latest reviews.
-http_response_code(501); echo 'Stats endpoint TODO';
+<?php
+require __DIR__.'/../auth/cek-session.php';require __DIR__.'/../config/database.php';require __DIR__.'/../config/helpers.php';
+try{$pdo=getDB();$data=['total_menu'=>(int)$pdo->query('SELECT COUNT(*) FROM menus')->fetchColumn(),'total_ulasan'=>(int)$pdo->query('SELECT COUNT(*) FROM reviews')->fetchColumn(),'ulasan_tampil'=>(int)$pdo->query('SELECT COUNT(*) FROM reviews WHERE is_visible=1')->fetchColumn(),'lokasi_aktif'=>(int)$pdo->query('SELECT COUNT(*) FROM locations WHERE is_active=1')->fetchColumn(),'ulasan_terbaru'=>$pdo->query('SELECT id,name,rating,message,created_at,is_visible FROM reviews ORDER BY datetime(created_at) DESC LIMIT 5')->fetchAll()];kirimJson(['success'=>true,'data'=>$data]);}
+catch(Throwable $e){error_log($e->getMessage());kirimJson(['success'=>false,'message'=>'Gagal mengambil statistik.'],500);}
