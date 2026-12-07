@@ -90,3 +90,55 @@ function hitungMenuPilihan(PDO $pdo, int $kecualiId = 0): int
     $stmt->execute(['id' => $kecualiId]);
     return (int) $stmt->fetchColumn();
 }
+
+// Upload gambar menu dari form admin.
+// Hasil: ['path' => 'assets/images/uploads/xxx.jpg' | null, 'error' => string | null]
+// path null + error null = tidak ada file yang diunggah (gambar lama tetap dipakai).
+const FOLDER_UPLOAD_MENU = 'assets/images/uploads/';
+const UKURAN_GAMBAR_MAKS = 2 * 1024 * 1024; // 2 MB
+
+function simpanGambarMenu(?array $file): array
+{
+    if ($file === null || ($file['error'] ?? UPLOAD_ERR_NO_FILE) === UPLOAD_ERR_NO_FILE) {
+        return ['path' => null, 'error' => null];
+    }
+    if (is_array($file['error'])) {
+        return ['path' => null, 'error' => 'Data yang dikirim tidak valid.'];
+    }
+    if ($file['error'] === UPLOAD_ERR_INI_SIZE || $file['error'] === UPLOAD_ERR_FORM_SIZE) {
+        return ['path' => null, 'error' => 'Ukuran gambar maksimal 2 MB.'];
+    }
+    if ($file['error'] !== UPLOAD_ERR_OK || !is_uploaded_file($file['tmp_name'])) {
+        return ['path' => null, 'error' => 'Gambar gagal diunggah. Coba lagi.'];
+    }
+    if ($file['size'] > UKURAN_GAMBAR_MAKS) {
+        return ['path' => null, 'error' => 'Ukuran gambar maksimal 2 MB.'];
+    }
+
+    // cek isi file yang sebenarnya (bukan dari nama/ekstensi yang dikirim browser)
+    $info = @getimagesize($file['tmp_name']);
+    $tipe = [IMAGETYPE_JPEG => 'jpg', IMAGETYPE_PNG => 'png', IMAGETYPE_WEBP => 'webp'];
+    if ($info === false || !isset($tipe[$info[2]])) {
+        return ['path' => null, 'error' => 'File harus berupa gambar JPG, PNG, atau WEBP.'];
+    }
+
+    $folder = __DIR__ . '/../../' . FOLDER_UPLOAD_MENU;
+    if (!is_dir($folder) && !mkdir($folder, 0755, true)) {
+        return ['path' => null, 'error' => 'Folder gambar tidak bisa dibuat.'];
+    }
+
+    // nama file dibuat sendiri: tanpa spasi dan tidak bisa bentrok
+    $nama = 'menu-' . bin2hex(random_bytes(8)) . '.' . $tipe[$info[2]];
+    if (!move_uploaded_file($file['tmp_name'], $folder . $nama)) {
+        return ['path' => null, 'error' => 'Gambar gagal disimpan.'];
+    }
+    return ['path' => FOLDER_UPLOAD_MENU . $nama, 'error' => null];
+}
+
+// Hapus gambar lama hanya kalau memang hasil upload admin (foto bawaan tidak disentuh).
+function hapusGambarUpload(?string $path): void
+{
+    if ($path !== null && preg_match('#^' . preg_quote(FOLDER_UPLOAD_MENU, '#') . 'menu-[a-f0-9]+\.(jpg|png|webp)$#', $path)) {
+        @unlink(__DIR__ . '/../../' . $path);
+    }
+}

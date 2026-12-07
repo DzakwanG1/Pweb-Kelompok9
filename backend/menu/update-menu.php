@@ -18,6 +18,14 @@ if ($hasil['error'] !== null) {
 }
 $data = $hasil['data'];
 
+$up = simpanGambarMenu($_FILES['image_file'] ?? null);
+if ($up['error'] !== null) {
+    redirectPesan('error', $up['error'], $kembali);
+}
+if ($up['path'] !== null) {
+    $data['image'] = $up['path'];
+}
+
 try {
     $pdo = getDB();
 
@@ -69,6 +77,10 @@ try {
         'is_featured' => $pilihan,
         'id' => $id,
     ]);
+
+    if ($up['path'] !== null) {
+        hapusGambarUpload($menu['image'] ?? null);
+    }
 } catch (PDOException $e) {
     error_log($e->getMessage());
     redirectPesan('error', 'Gagal menyimpan menu. Coba lagi.', $kembali);
