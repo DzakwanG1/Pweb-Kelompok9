@@ -71,7 +71,7 @@ require __DIR__.'/../includes/header.php';
     <section class="dash-panel" aria-labelledby="dash-ulasan">
       <div class="dash-panel-head"><h2 id="dash-ulasan">Ulasan terbaru</h2><a class="text-link" href="kelola-ulasan.php">Lihat semua</a></div>
       <?php if (!$ulasanBaru): ?>
-        <p class="dash-empty">Belum ada ulasan. Bagikan halaman Kontak &amp; Ulasan ke pelanggan supaya mereka bisa menulis.</p>
+        <p class="dash-empty">Belum ada ulasan.</p>
       <?php else: ?>
       <ul class="dash-reviews">
         <?php foreach ($ulasanBaru as $r): ?>
