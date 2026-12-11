@@ -127,3 +127,7 @@ body>main{flex:1 0 auto}
 .voice-photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
 .admin-review-photo{display:block;width:min(100%,220px);margin:8px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .admin-review-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+.benefit-band { background: var(--cream); color: var(--ink); }
+.benefit-grid p { color: var(--muted); }
+.benefit-grid span { color: var(--red); }
