@@ -14,6 +14,12 @@ function getDB(): PDO
         $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
         $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
         $pdo->exec('PRAGMA foreign_keys = ON');
+
+        // Database lama belum punya kolom foto ulasan: tambahkan otomatis (sekali saja).
+        $kolom = array_column($pdo->query('PRAGMA table_info(reviews)')->fetchAll(), 'name');
+        if ($kolom && !in_array('photo', $kolom, true)) {
+            $pdo->exec('ALTER TABLE reviews ADD COLUMN photo TEXT');
+        }
     }
 
     return $pdo;

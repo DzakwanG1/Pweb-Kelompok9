@@ -25,6 +25,7 @@ CREATE TABLE IF NOT EXISTS reviews (
     name       TEXT    NOT NULL,
     rating     INTEGER NOT NULL CHECK (rating BETWEEN 1 AND 5),
     message    TEXT    NOT NULL,
+    photo      TEXT,                                                    -- path foto ulasan (uploads/reviews/...), boleh kosong
     is_visible INTEGER NOT NULL DEFAULT 0 CHECK (is_visible IN (0, 1)),    -- 0 = menunggu persetujuan admin
     created_at TEXT    NOT NULL DEFAULT CURRENT_TIMESTAMP
 );

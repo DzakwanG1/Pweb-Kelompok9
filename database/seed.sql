@@ -95,8 +95,8 @@ INSERT INTO locations
 SELECT
     'Sadida Dermo',
     'Jl. Merbabu 194, Kel. Dermo, Kec. Mojoroto, Kota Kediri 64111',
-    '0877770067640',
-    '62877770067640',
+    '087770067640',
+    '6287770067640',
     'https://maps.google.com/?q=Jl+Merbabu+194+Dermo+Kediri',
     1
 WHERE NOT EXISTS (
