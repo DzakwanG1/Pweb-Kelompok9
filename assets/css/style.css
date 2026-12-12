@@ -131,3 +131,7 @@ body>main{flex:1 0 auto}
 .benefit-band { background: var(--cream); color: var(--ink); }
 .benefit-grid p { color: var(--muted); }
 .benefit-grid span { color: var(--red); }
+
+.order-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px;font-size:.92rem;color:var(--muted)}
+.order-links a{font-weight:700;color:var(--red);text-decoration:none;border-bottom:2px solid currentColor}
+.social-links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px}

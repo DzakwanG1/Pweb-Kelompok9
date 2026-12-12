@@ -49,5 +49,5 @@ function deskripsiHome($m){
 </div></section>
 <section class="benefit-band"><div class="container benefit-grid"><div><span>01</span><h3>Rasa yang nikmat</h3><p>Menu ayam dengan pilihan saus dan sambal.</p></div><div><span>02</span><h3>Harga bersahabat</h3><p>Pilihan menu untuk menemani aktivitasmu.</p></div><div><span>03</span><h3>Mudah dipesan</h3><p>Hubungi kami melalui WhatsApp untuk pemesanan.</p></div></div></section>
 <section class="voices-band" id="home-reviews" hidden><div class="container"><div class="section-heading"><div><h2>Kata mereka yang sudah mampir</h2></div><a class="text-link" href="kontak.php">Tulis ulasanmu →</a></div><div id="home-reviews-list" class="voices-grid"></div></div></section>
-<section class="cta-section container"><div><span class="eyebrow">LAPAR? SADIDA AJA</span><h2>Sudah tahu mau makan apa hari ini?</h2><p>Lihat pilihan menu kami dan pesan dengan mudah.</p></div><a class="button" href="menu.php">Lihat Menu Sekarang →</a></section>
+<section class="cta-section container"><div><span class="eyebrow">LAPAR? SADIDA AJA</span><h2>Sudah tahu mau makan apa hari ini?</h2><p>Lihat pilihan menu kami dan pesan dengan mudah.</p><?= linkPesan() ?></div><a class="button" href="menu.php">Lihat Menu Sekarang →</a></section>
 </main><?php require __DIR__.'/includes/footer.php'; ?>
