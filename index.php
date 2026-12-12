@@ -37,7 +37,7 @@ function deskripsiHome($m){
  <div class="hero-copy"><span class="eyebrow">FRESH • CRISPY • DELICIOUS</span><h1>Renyahnya bikin <em>nagih.</em></h1>
  <p>Nikmati fried chicken dengan pilihan menu yang lezat dan harga yang tetap bersahabat.</p>
  <?php if($minPrice): ?><p class="hero-price">Mulai dari <b><?= rupiahHome($minPrice) ?></b></p><?php endif; ?>
- <div class="hero-actions"><a class="button" href="menu.php">Jelajahi Menu <span>→</span></a><a class="text-link" href="https://wa.me/62877770067640" target="_blank" rel="noopener">Pesan via WhatsApp ↗</a></div>
+ <div class="hero-actions"><a class="button" href="menu.php">Jelajahi Menu <span>→</span></a><a class="text-link" href="https://wa.me/6287770067640" target="_blank" rel="noopener">Pesan via WhatsApp ↗</a></div>
  <div class="hero-note"><span>✦</span> Dibuat untuk menemani waktu makanmu</div></div>
  <div class="hero-visual"><div class="hero-photo"><img src="assets/images/fried chicken jumbo + sambal.jpeg" alt="Fried chicken jumbo dengan sambal"></div><div class="photo-tag"><b>GOOD FOOD</b><span>GOOD MOOD!</span></div><div class="hero-sticker">CRISPY<br>EVERY DAY</div></div>
 </section>
