@@ -2,6 +2,8 @@
 // Konfigurasi lokal. Jangan commit secret/credential.
 define('APP_NAME','Sadida Fried Chicken');
 define('WHATSAPP_DEFAULT','6282232640637');
+// Nomor sertifikat halal (isi sesuai sertifikat BPJPH, contoh format: ID3xxxxxxxxxxxxxxxx). Kosongkan = nomor tidak tampil di beranda.
+define('HALAL_NUMBER','ID35410028804910925');
 // Link pesan & sosmed. Isi dengan alamat lengkap (https://...). Kosongkan kalau belum ada, otomatis tidak tampil.
 define('LINK_GRABFOOD','https://app.grab.com/s/DgkbjkAy');
 define('LINK_GOFOOD','https://gofood.link/a/PsWaxHE');

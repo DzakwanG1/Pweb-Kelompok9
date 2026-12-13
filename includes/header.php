@@ -17,11 +17,10 @@ if ($inAdmin) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?> | <?= APP_NAME ?></title>
 <?php if ($inAdmin): ?><meta name="robots" content="noindex, nofollow"><?php endif; ?>
-<meta name="description" content="Sadida Fried Chicken - ayam crispy, menu, harga, lokasi, dan ulasan pelanggan.">
+<meta name="description" content="Sadida Fried Chicken - fried chicken enak dan halal, menu, harga, lokasi, dan ulasan pelanggan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="<?= $base ?>assets/images/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="<?= $base ?>assets/images/favicon-32.png">
 <link rel="shortcut icon" href="<?= $base ?>favicon.ico">
 <link rel="apple-touch-icon" href="<?= $base ?>assets/images/apple-touch-icon.png">
@@ -29,7 +28,10 @@ if ($inAdmin) {
 <link rel="stylesheet" href="<?= $base ?>assets/css/style.css">
 </head><body>
 <header class="site-header">
-  <a class="brand" href="<?= $inAdmin ? ($adminLogin ? 'dashboard.php' : 'login.php') : $base.'index.php' ?>"><span class="brand-mark">S</span><span>SADIDA<small>FRIED CHICKEN</small></span></a>
+  <a class="brand" href="<?= $inAdmin ? ($adminLogin ? 'dashboard.php' : 'login.php') : $base.'index.php' ?>"><img class="brand-logo" src="<?= $base ?>assets/images/logo-sadida.png" alt="Sadida Fried Chicken" width="640" height="289"></a>
+<?php if (!$inAdmin): ?>
+  <img class="halal-badge" src="assets/images/logo-halal.png" alt="Logo Halal Indonesia" width="203" height="360">
+<?php endif; ?>
   <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
   <nav class="main-nav">
 <?php if ($inAdmin): ?>

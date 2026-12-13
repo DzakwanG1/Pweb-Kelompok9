@@ -135,3 +135,13 @@ body>main{flex:1 0 auto}
 .order-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px;font-size:.92rem;color:var(--muted)}
 .order-links a{font-weight:700;color:var(--red);text-decoration:none;border-bottom:2px solid currentColor}
 .social-links{display:flex;flex-wrap:wrap;gap:6px 16px}
+/* === Revisi mitra: logo Sadida & Halal terbaru, tagline enak dan halal === */
+.brand-logo{height:46px;width:auto;display:block}
+.halal-badge{height:52px;width:auto;order:3;flex-shrink:0}
+.footer-brand .brand-logo{height:50px;box-sizing:content-box;background:#fff;padding:8px 14px;border-radius:10px}
+.hero-copy>.hero-tagline b{color:#ffd25a}
+.hero-copy>.halal-chip{display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin:0 0 14px;padding:8px 18px 8px 12px;border-radius:14px;background:#fff;color:var(--ink);font-size:.82rem;line-height:1.3}
+.halal-chip img{height:44px;width:auto}
+.halal-chip span{display:flex;flex-direction:column}
+.halal-chip b{color:var(--red);font-size:.95rem;letter-spacing:.02em}
+@media(max-width:680px){.brand-logo{height:38px}.halal-badge{order:0;height:42px;margin-left:auto}.site-header{gap:14px}.footer-brand .brand-logo{height:44px}}

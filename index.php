@@ -34,8 +34,9 @@ function deskripsiHome($m){
 ?>
 <main>
 <section class="hero-home">
- <div class="hero-copy"><span class="eyebrow">FRESH • CRISPY • DELICIOUS</span><h1>Renyahnya bikin <em>nagih.</em></h1>
- <p>Nikmati fried chicken dengan pilihan menu yang lezat dan harga yang tetap bersahabat.</p>
+ <div class="hero-copy"><span class="eyebrow">ENAK • HALAL • BERSAHABAT</span><h1>Renyahnya bikin <em>nagih.</em></h1>
+ <p class="hero-tagline">Fried chicken renyah yang <b>enak dan halal</b>, dengan harga yang tetap bersahabat.</p>
+ <?php if(defined('HALAL_NUMBER') && HALAL_NUMBER!==''): ?><p class="halal-chip"><img src="assets/images/logo-halal.png" alt="" width="203" height="360"><span>Bersertifikat Halal<b>No. <?= htmlspecialchars(HALAL_NUMBER) ?></b></span></p><?php endif; ?>
  <?php if($minPrice): ?><p class="hero-price">Mulai dari <b><?= rupiahHome($minPrice) ?></b></p><?php endif; ?>
  <div class="hero-actions"><a class="button" href="menu.php">Jelajahi Menu <span>→</span></a><a class="text-link" href="https://wa.me/6287770067640" target="_blank" rel="noopener">Pesan via WhatsApp ↗</a></div>
  <div class="hero-note"><span>✦</span> Dibuat untuk menemani waktu makanmu</div></div>
@@ -47,7 +48,7 @@ function deskripsiHome($m){
 <article class="menu-card"><div class="menu-card-image"><?php if(!empty($m['image']) && is_file(__DIR__.'/'.$m['image'])): ?><img src="<?= htmlspecialchars($m['image']) ?>" alt="<?= htmlspecialchars($m['name']) ?>"><?php else: ?><img src="assets/images/fried chicken jumbo + sambal.jpeg" alt="Fried chicken"><?php endif; ?><span class="category-pill"><?= htmlspecialchars($m['category']) ?></span><?php if($b=badgeHome($m)): ?><span class="menu-badge <?= $b[1] ?>"><?= $b[0] ?></span><?php endif; ?></div><div class="menu-card-body"><h3><?= htmlspecialchars($m['name']) ?></h3><p><?= htmlspecialchars($m['description'] ?: deskripsiHome($m)) ?></p><strong><?= rupiahHome($m['price']) ?></strong></div></article>
 <?php endforeach; else: ?><p class="empty-state">Menu sedang disiapkan. Silakan cek kembali nanti.</p><?php endif; ?>
 </div></section>
-<section class="benefit-band"><div class="container benefit-grid"><div><span>01</span><h3>Rasa yang nikmat</h3><p>Menu ayam dengan pilihan saus dan sambal.</p></div><div><span>02</span><h3>Harga bersahabat</h3><p>Pilihan menu untuk menemani aktivitasmu.</p></div><div><span>03</span><h3>Mudah dipesan</h3><p>Hubungi kami melalui WhatsApp untuk pemesanan.</p></div></div></section>
+<section class="benefit-band"><div class="container benefit-grid"><div><span>01</span><h3>Enak dan halal</h3><p>Menu ayam dengan pilihan saus dan sambal, dijamin halal.</p></div><div><span>02</span><h3>Harga bersahabat</h3><p>Pilihan menu untuk menemani aktivitasmu.</p></div><div><span>03</span><h3>Mudah dipesan</h3><p>Hubungi kami melalui WhatsApp untuk pemesanan.</p></div></div></section>
 <section class="voices-band" id="home-reviews" hidden><div class="container"><div class="section-heading"><div><h2>Kata mereka yang sudah mampir</h2></div><a class="text-link" href="kontak.php">Tulis ulasanmu →</a></div><div id="home-reviews-list" class="voices-grid"></div></div></section>
 <section class="cta-section container"><div><span class="eyebrow">LAPAR? SADIDA AJA</span><h2>Sudah tahu mau makan apa hari ini?</h2><p>Lihat pilihan menu kami dan pesan dengan mudah.</p><?= linkPesan() ?></div><a class="button" href="menu.php">Lihat Menu Sekarang →</a></section>
 </main><?php require __DIR__.'/includes/footer.php'; ?>
